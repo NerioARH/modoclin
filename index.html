@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="es" data-type="service" data-radius="soft" data-buttons="solid">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="page-type" content="service">
+  <meta name="site-kind" content="other">
+  <title>ModoClin · Desarrollo de software a medida para clínicas</title>
+  <meta name="description" content="Diseñamos y desarrollamos software a medida para clínicas y consultorios. Explora cómo adaptar la historia clínica, la agenda y el seguimiento a tu equipo.">
+  <meta name="theme-color" content="#243de0">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ModoClin">
+  <meta property="og:title" content="ModoClin · Software clínico a medida">
+  <meta property="og:description" content="Cada clínica tiene su modo. Desarrollamos software a partir de cómo trabaja tu equipo.">
+  <meta property="og:image" content="./compartir.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="ModoClin. Software clínico a medida.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/x-icon" href="assets/marca/favicon.ico">
+  <link rel="icon" type="image/svg+xml" href="assets/marca/favicon.svg">
+  <link rel="apple-touch-icon" href="assets/marca/app-180.png">
+  <link rel="preload" href="assets/fuentes/space-grotesk-bold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fuentes/ibm-plex-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="estilos.css">
+  <script defer src="sitio.js"></script>
+</head>
+<body id="inicio">
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="0" height="0">
+    <symbol id="i-Abrir" viewBox="0 0 24 24"><path d="M13 6H5Q3 6 3 8V20Q3 22 5 22H17Q19 22 19 20V12M13 2H23V12M23 2L10 15"/></symbol>
+<symbol id="i-Aceptar" viewBox="0 0 24 24"><path d="M4 12L10 18L21 6"/></symbol>
+<symbol id="i-Agenda" viewBox="0 0 24 24"><path d="M4 5H20Q22 5 22 7V20Q22 22 20 22H4Q2 22 2 20V7Q2 5 4 5Z M7 2V8M17 2V8M2 11H22M7 16h3m4 0h3"/></symbol>
+<symbol id="i-Ajustes" viewBox="0 0 24 24"><path d="M2 7H8M13 7H22M2 17H12M17 17H22 M13 7A2.5 2.5 0 1 1 12.999 7 M17 17A2.5 2.5 0 1 1 16.999 17"/></symbol>
+<symbol id="i-Cerrar" viewBox="0 0 24 24"><path d="M3 3L21 21M21 3L3 21"/></symbol>
+<symbol id="i-Flecha" viewBox="0 0 24 24"><path d="M3 12H21M14 5L21 12L14 19"/></symbol>
+<symbol id="i-Historia" viewBox="0 0 24 24"><path d="M7 2H15L20 7V20Q20 22 18 22H6Q4 22 4 20V4Q4 2 7 2Z M15 2V7H20M8 11H16M8 15H16M8 19H12"/></symbol>
+<symbol id="i-Lista" viewBox="0 0 24 24"><path d="M6 2V22M11 7H22M11 13H19M11 19H15M2 2H6"/></symbol>
+<symbol id="i-Mensajes" viewBox="0 0 24 24"><path d="M6 19H4Q2 19 2 17V5Q2 3 4 3H20Q22 3 22 5V17Q22 19 20 19H12L6 23Z M7 9H17M7 13H14"/></symbol>
+<symbol id="i-Paciente" viewBox="0 0 24 24"><path d="M12 2A4.5 4.5 0 1 1 11.999 2 M3 22V20 Q3 14 12 14Q21 14 21 20V22"/></symbol>
+<symbol id="i-Resumen" viewBox="0 0 24 24"><path d="M3 4H10V11H3Z M14 4H21V11H14Z M3 15H10V22H3Z M14 15H21V22H14Z"/></symbol>
+<symbol id="i-Tiempo" viewBox="0 0 24 24"><path d="M12 2 A10 10 0 1 1 11.999 2 M12 6V12L16 15"/></symbol>
+    <symbol id="i-Subir" viewBox="0 0 24 24"><path d="M5.5 18.5 19 5M6.5 5H19v12.5"/></symbol>
+    <symbol id="i-Bajar" viewBox="0 0 24 24"><path d="M12 3v18m-7-7 7 7 7-7"/></symbol>
+    <symbol id="i-Sumar" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+    <symbol id="i-Ig" viewBox="0 0 24 24"><rect x="2.5" y="2.5" width="19" height="19" rx="5"/><circle cx="12" cy="12" r="4.45"/><circle cx="17.7" cy="6.5" r="1.2" stroke="none" fill="currentColor"/></symbol>
+    <symbol id="i-Copiar" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M16 5V4a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v11a1 1 0 0 0 1 1h1"/></symbol>
+  </svg>
+  <header class="header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="#inicio" aria-label="ModoClin, inicio"><img width="200" height="36" src="assets/marca/modoclin-inverso.svg" alt="ModoClin"></a>
+      <nav id="menu" class="nav" aria-label="Principal">
+        <a href="#soluciones">Soluciones</a>
+        <a href="#proceso">Cómo trabajamos</a>
+        <a href="#preguntas">Preguntas frecuentes</a>
+        <a class="mobile-contact" href="#contacto">Contacto <svg class="icon " aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-Flecha"></use></svg></a>
+      </nav>
+      <div class="actions">
+        <a class="btn outline small" href="#contacto">Hablemos <svg class="icon " aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-Subir"></use></svg></a>
+        <button class="menu-button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú" hidden><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+  <main id="contenido">
+    <section class="hero hero-split" aria-labelledby="principal" data-enter>
+      <div class="wrap hero-interior">
+        <div class="hero-text">
+          <h1 id="principal"><span>Cada clínica</span> <span>tiene <em>su modo.</em></span></h1>
+          <p>Diseñamos y desarrollamos software a medida para clínicas y consultorios, desde la agenda de recepción hasta la historia clínica.</p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#contacto">Cuéntanos tu proyecto <svg class="icon " aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-Flecha"></use></svg></a>
+            <a class="text-link" href="#soluciones">Ver ejemplos <svg class="icon " aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-Bajar"></use></svg></a>
+          </div>
+        </div>
+        <div class="hero-visual" data-visual aria-hidden="true">
+          <svg class="cross" viewBox="0 0 660 660" fill="none"><path d="M218 33H442V218H627V442H442V627H218V442H33V218H218Z"/></svg>
+          <img class="doctor" src="assets/img/doctora.webp" srcset="assets/img/doctora-672.webp 672w, assets/img/doctora.webp 1254w" sizes="(max-width: 759px) min(86vw, 440px), (max-width: 1140px) 51vw, min(48vw, 790px)" alt="" width="1254" height="1254" fetchpriority="high">
+          <div class="ticket">
+            <div class="ticket-tab">AGENDA DE HOY</div>
+            <div class="ticket-inner">
+              <span class="pictogram"><svg class="icon " aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-Agenda"></use></svg></span>
+              <span class="appointment"><strong>Consulta de control</strong><span>10:30 – 11:00</span></span>
+              <span class="tick"><svg class="icon " aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-Aceptar"></use></svg></span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <nav class="solution-strip" aria-label="Explorar ejemplos por necesidad">
+        <div class="wrap links">
+          <a href="#historia" data-choice="historia"><svg class="icon " aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-Historia"></use></svg><span>Historia clínica</span><svg class="icon " aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-Subir"></use></svg></a>
+          <a href="#agenda" data-choice="agenda"><svg class="icon " aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-Agenda"></use></svg><span>Agenda médica</span><svg class="icon " aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-Subir"></use></svg></a>
+          <a href="#seguimiento" data-choice="seguimiento"><svg class="icon " aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-Paciente"></use></svg><span>Seguimiento de pacientes</span><svg class="icon " aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-Subir"></use></svg></a>
+        </div>
+      </nav>
+    </section>
+    <section class="examples" id="soluciones" aria-labelledby="ejemplos-titulo">
+      <div class="wrap">
+        <h2 id="ejemplos-titulo">¿Qué necesita <em>tu equipo?</em></h2>
+        <div class="examples-grid">
+          <div class="example-options">
+            <p>Cada proyecto parte de una tarea que hoy le cuesta tiempo a tu equipo. Elige un ejemplo para ver cómo la resolveríamos.</p>
+            <div class="choices" aria-label="Ejemplos de desarrollo">
+              <a href="#historia" id="op-historia" data-choice="historia"><span>Consulta médica</span><svg class="icon " aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-Flecha"></use></svg></a>
+              <a href="#agenda" id="op-agenda" data-choice="agenda"><span>Recepción y sedes</span><svg class="icon " aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-Flecha"></use></svg></a>
+              <a href="#seguimiento" id="op-seguimiento" data-choice="seguimiento"><span>Fisioterapia</span><svg class="icon " aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-Flecha"></use></svg></a>
+            </div>
+          </div>
+          <div class="showcase">
+            <article id="historia" class="case">
+              <div class="case-title">
+                <h3>¿Qué quedó pendiente?</h3>
+                <p>Al abrir un control, el profesional puede consultar la nota anterior mientras registra la visita de hoy.</p>
+              </div>
+              <div class="demo">
+                <div class="demo-top"><svg class="icon " aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-Historia"></use></svg><strong>Historia clínica</strong><span>Ficha 014</span></div>
+                <div class="record">
+                  <div class="record-col"><span class="file-tab">12 MAR</span><div><strong>Consulta anterior</strong><p>Revisar el informe en la próxima visita.</p></div></div>
+                  <div class="record-col"><span class="file-tab lime">HOY</span><div><strong>Consulta de control</strong><p>Informe revisado con el paciente.</p></div></div>
+                </div>
+              </div>
+              <small>Ejemplo con datos ficticios</small>
+            </article>
+            <article id="agenda" class="case">
+              <div class="case-title">
+                <h3>¿En qué sede queda la cita?</h3>
+                <p>Recepción puede revisar cambios de horario y citas por confirmar sin saltar de un calendario a otro.</p>
+              </div>
+              <div class="demo">
+                <div class="demo-top"><svg class="icon " aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-Agenda"></use></svg><strong>Agenda del equipo</strong><span>Martes 14</span></div>
+                <div class="appointments">
+                  <div><time>09:00</time><span>Centro · Consulta</span><b><svg class="icon " aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-Aceptar"></use></svg> Confirmada</b></div>
+                  <div><time>10:30</time><span>Norte · Control</span><b><svg class="icon " aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-Aceptar"></use></svg> Confirmada</b></div>
+                  <div><time>11:30</time><span>Centro · Control</span><b><svg class="icon " aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-Tiempo"></use></svg> Pendiente</b></div>
+                </div>
+              </div>
+              <small>Ejemplo con datos ficticios</small>
+            </article>
+            <article id="seguimiento" class="case">
+              <div class="case-title">
+                <h3>¿Qué cambió entre sesiones?</h3>
+                <p>El equipo de fisioterapia puede comparar la flexión de la rodilla en dos sesiones sin revisar cada nota por separado.</p>
+              </div>
+              <div class="demo">
+                <div class="demo-top"><svg class="icon " aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-Paciente"></use></svg><strong>Flexión de rodilla</strong><span>Ficha 028</span></div>
+                <div class="progress">
+                  <div><span>Sesión 1</span><span class="bar one"></span><strong>85°</strong></div>
+                  <div><span>Sesión 4</span><span class="bar two"></span><strong>105°</strong></div>
+                </div>
+              </div>
+              <small>Ejemplo con datos ficticios</small>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="process" id="proceso" aria-labelledby="proceso-titulo">
+      <div class="wrap process-frame">
+        <div class="process-copy">
+          <h2 id="proceso-titulo">Primero, cuéntanos <em>cómo atiendes.</em></h2>
+          <div class="steps">
+            <div class="step">
+              <h3><button type="button" aria-controls="paso-0" aria-expanded="true"><span class="number">01</span>Conocemos tu rutina<svg class="icon " aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-Sumar"></use></svg></button></h3>
+              <p id="paso-0">Recorremos una consulta ficticia con tu equipo. Identificamos qué necesita recepción, qué registra el profesional y dónde se complica el trabajo.</p>
+            </div>
+            <div class="step">
+              <h3><button type="button" aria-controls="paso-1" aria-expanded="true"><span class="number">02</span>Probamos un prototipo<svg class="icon " aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-Sumar"></use></svg></button></h3>
+              <p id="paso-1">Dibujamos las pantallas para que pruebes una tarea habitual. Tu equipo nos dice qué falta, qué sobra y qué conviene tener a la vista.</p>
+            </div>
+            <div class="step">
+              <h3><button type="button" aria-controls="paso-2" aria-expanded="true"><span class="number">03</span>Desarrollamos tu sistema<svg class="icon " aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-Sumar"></use></svg></button></h3>
+              <p id="paso-2">Con el alcance acordado, programamos las funciones que elegiste. Revisamos cada entrega con quienes usarán el sistema en su día a día.</p>
+            </div>
+          </div>
+        </div>
+        <div class="process-visual" data-visual>
+          <div class="shot current"><img loading="lazy" decoding="async" src="assets/img/equipo.webp" srcset="assets/img/equipo-720.webp 720w, assets/img/equipo.webp 1536w" sizes="(max-width: 759px) 90vw, min(62vw, 1030px)" width="1536" height="1024" alt="Una médica y un diseñador revisan una tableta en una imagen ilustrativa."></div>
+          <div class="shot interface" hidden><img loading="lazy" decoding="async" src="assets/img/consulta.webp" width="2000" height="1040" alt="Maqueta de consulta de control con el registro anterior junto al actual. Datos ficticios."></div>
+          <div class="shot" hidden><img loading="lazy" decoding="async" src="assets/img/papeleria.webp" srcset="assets/img/papeleria-720.webp 720w, assets/img/papeleria.webp 1536w" sizes="(max-width: 759px) 90vw, min(62vw, 1030px)" width="1536" height="1024" alt="Carpeta azul de proyecto y tarjetas de ModoClin."></div>
+        </div>
+      </div>
+    </section>
+    <section class="questions" id="preguntas" aria-labelledby="preguntas-titulo">
+      <div class="wrap faq-grid">
+        <div><h2 id="preguntas-titulo">Preguntas <em>frecuentes</em></h2>
+          <a class="text-link" href="#contacto">Tengo otra pregunta <svg class="icon " aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-Bajar"></use></svg></a>
+        </div>
+        <div class="faq-list">
+          <details><summary>¿Trabajan con mi especialidad?<svg class="icon " aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-Sumar"></use></svg></summary><p>Trabajamos con clínicas y consultorios de distintas especialidades. Para entender cómo trabajas, cuéntanos qué registra el equipo, quién consulta esa información y qué le cuesta hacer hoy.</p></details>
+          <details><summary>¿Podemos empezar con una sola necesidad?<svg class="icon " aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-Sumar"></use></svg></summary><p>Sí. Puedes empezar por algo tan concreto como coordinar la agenda de dos profesionales o consultar la nota anterior durante un control. Definimos contigo qué incluir en la primera versión.</p></details>
+          <details><summary>¿Cuánto cuesta desarrollar el software?<svg class="icon " aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-Sumar"></use></svg></summary><p>La cotización depende de las tareas que cubrirá el sistema, los perfiles de usuario y el trabajo necesario para trasladar datos o conectar herramientas. Primero acordamos el alcance y después preparamos la propuesta.</p></details>
+          <details><summary>¿Cuánto tarda el desarrollo?<svg class="icon " aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-Sumar"></use></svg></summary><p>El plazo se estima según el alcance y las etapas de revisión. En la propuesta de tu proyecto detallamos qué se entregaría en cada etapa y cuándo podría probarlo tu equipo.</p></details>
+          <details><summary>¿Pueden conectar las herramientas que ya usamos?<svg class="icon " aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-Sumar"></use></svg></summary><p>Podemos evaluar una integración o una migración. Necesitamos conocer las herramientas, sus opciones de conexión y los permisos disponibles antes de confirmar qué es viable.</p></details>
+          <details><summary>¿Necesitan ver historias clínicas reales?<svg class="icon " aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-Sumar"></use></svg></summary><p>Para entender el proceso basta con un caso inventado. Evita enviarnos historias clínicas, capturas o datos de pacientes. Los permisos de acceso y los requisitos específicos del proyecto se revisan con tu equipo.</p></details>
+        </div>
+      </div>
+    </section>
+    <section class="contact" id="contacto" aria-labelledby="contacto-titulo">
+      <div class="wrap contact-grid">
+        <div>
+          <h2 id="contacto-titulo">Hablemos de<br> <em>tu clínica.</em></h2>
+          <p>Escríbenos a <a class="inline" href="https://www.instagram.com/modoclinn/" target="_blank" rel="noopener noreferrer">@modoclinn</a> y cuéntanos qué tarea te gustaría mejorar. Con un ejemplo ficticio basta.</p>
+          <a class="btn primary" href="https://www.instagram.com/modoclinn/" target="_blank" rel="noopener noreferrer"><svg class="icon " aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-Ig"></use></svg> Abrir Instagram <svg class="icon " aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-Subir"></use></svg></a>
+        </div>
+        <div class="message">
+          <div class="message-folder"><svg class="icon " aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-Mensajes"></use></svg> Para empezar</div>
+          <div class="message-paper">
+            <p id="ejemplo-mensaje">Hola, ModoClin. Queremos consultar los pendientes de la visita anterior mientras registramos la de hoy. ¿Cómo podríamos hacerlo?</p>
+            <button class="copy text-link" type="button" hidden><svg class="icon " aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-Copiar"></use></svg> <span>Copiar ejemplo</span></button>
+            <div class="copy-status" role="status"></div>
+            <small>Adapta el mensaje a tu caso. Evita compartir datos de pacientes.</small>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap footer-row">
+      <a class="wordmark" href="#inicio" aria-label="ModoClin, volver al inicio"><img width="200" height="36" loading="lazy" src="assets/marca/modoclin-inverso.svg" alt="ModoClin"></a>
+      <p>© <span id="year">2026</span> ModoClin</p>
+      <a class="text-link" href="#inicio">Volver arriba <svg class="icon up" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-Bajar"></use></svg></a>
+    </div>
+  </footer>
+</body>
+</html>
